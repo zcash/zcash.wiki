@@ -5,6 +5,12 @@
 Common Agenda
 =============
 
+Before the meeting:
+
+- Ensure the specific topic + agenda is shared with the team at least
+  1 day ahead of the meeting.
+- Ensure an attendee is available to be a note taker.
+
 Most Topical Meetings reuse this common agenda:
 
 #. Select upcoming topics for at least the next two weeks.
@@ -21,9 +27,11 @@ Most Topical Meetings reuse this common agenda:
    * Are the follow up tasks and owners clear?
    * Any parting thoughts.
 
-MC tips
--------
+Meeting coordinator tips
+------------------------
 
+- Set a countdown timer or clock you can refer to, especially if you
+  can share it with the attendees.
 - If any subtopic takes too much time and is important to make progress
   on, spin off a follow up meeting with a focused group.
 
