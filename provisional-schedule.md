@@ -1,4 +1,4 @@
-THIS PAGE IS DUE TO BE DELETED!
+THIS PAGE IS OUT OF DATE AND DUE TO BE DELETED!
 
 Refer to https://github.com/zcash/zcash/milestones instead.
 
