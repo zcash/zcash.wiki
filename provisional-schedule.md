@@ -1,4 +1,6 @@
-This is provisional and may be totally inaccurate.
+THIS PAGE IS DUE TO BE DELETED!
+
+Refer to https://github.com/zcash/zcash/milestones instead.
 
 - _2017-11-20 v1.0.13 release_
 - _2018-01-01 v1.0.14 release_
