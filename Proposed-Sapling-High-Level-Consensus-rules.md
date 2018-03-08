@@ -22,30 +22,30 @@ Here's my attempt at requirements and strawman design to clarify this conversati
 
 **Sapling Protocol Consensus Requirements:**
 
-**R1. Transparent Transfers Unchanged:** There are no significant changes to transparent transfer functionality as compared to the Overwinter consensus rules.
-**R2. Z1 Receive:** Transferring funds into a Z1 address is (still) possible using a `Sprout Proof`.
-**R3. Z1 Send:** Transferring funds out of a Z1 address is (still) possible using a `Sprout Proof`.
-**R4. Z2 Receive:** Transferring funds into a Z2 address is possible with a `Sapling Output Proof`.
-**R5. Z2 Send:** Transferring funds out of a Z2 address is possible with a `Sapling Input Proof`.
-**R6. Transparent Balance Equation:** The transparent value flowing into the transaction must equal the transparent value flowing out:
+- **R1. Transparent Transfers Unchanged:** There are no significant changes to transparent transfer functionality as compared to the Overwinter consensus rules.
+- **R2. Z1 Receive:** Transferring funds into a Z1 address is (still) possible using a `Sprout Proof`.
+- **R3. Z1 Send:** Transferring funds out of a Z1 address is (still) possible using a `Sprout Proof`.
+- **R4. Z2 Receive:** Transferring funds into a Z2 address is possible with a `Sapling Output Proof`.
+- **R5. Z2 Send:** Transferring funds out of a Z2 address is possible with a `Sapling Input Proof`.
+- **R6. Transparent Balance Equation:** The transparent value flowing into the transaction must equal the transparent value flowing out:
 
-- the sum of ZEC coming from all transparent inputs via `vin`, Sprout deshielding from the `vpub_new` fields within `vjoinsplit`, and Sapling deshielding funds from the `vpub_new_sapling` fields within `vsaplingin`, **MINUS**
-- the sum of ZEC coming going to transparent outputs via `vout`, Sprout shielding into the `vpub_old` fields within `vjoinsplit`, Sapling shielding into the `vpub_new_sapling` fields within `vsaplingin`, and finally the transparent transaction fee
-- is exactly zero.
+  - the sum of ZEC coming from all transparent inputs via `vin`, Sprout deshielding from the `vpub_new` fields within `vjoinsplit`, and Sapling deshielding funds from the `vpub_new_sapling` fields within `vsaplingin`, **MINUS**
+  - the sum of ZEC coming going to transparent outputs via `vout`, Sprout shielding into the `vpub_old` fields within `vjoinsplit`, Sapling shielding into the `vpub_new_sapling` fields within `vsaplingin`, and finally the transparent transaction fee
+  - is exactly zero.
 
-**R7. Sprout Balance Equation:** The total value flowing into Sprout proofs within a transaction must equal the total value flowing our of Sprout proofs within that transaction:
+- **R7. Sprout Balance Equation:** The total value flowing into Sprout proofs within a transaction must equal the total value flowing our of Sprout proofs within that transaction:
 
-- the sum of ZEC coming from shielded `Sprout input notes` and `vpub_old` fields for all of `vjoinsplit`, **MINUS**
-- the sum of ZEC going to shielded `Sprout output notes` and `vpub_new` fields for all of `vjoinsplit`.
-- is exactly zero
+  - the sum of ZEC coming from shielded `Sprout input notes` and `vpub_old` fields for all of `vjoinsplit`, **MINUS**
+  - the sum of ZEC going to shielded `Sprout output notes` and `vpub_new` fields for all of `vjoinsplit`.
+  - is exactly zero
 
-**R8. Sapling Balance Equation:** The total value flowing into Sapling proofs within a transaction must equal the total value flowing our of Sapling proofs within that transaction:
+- **R8. Sapling Balance Equation:** The total value flowing into Sapling proofs within a transaction must equal the total value flowing our of Sapling proofs within that transaction:
 
-- the sum of ZEC coming from shielded `Sapling input notes` and `vpub_old_sapling` fields for all of `vsaplingin`, **MINUS**
-- the sum of ZEC going to shielded `Sapling output notes` and `vpub_new_sapling` fields for all of `vsaplingout`
-- is exactly zero.
+  - the sum of ZEC coming from shielded `Sapling input notes` and `vpub_old_sapling` fields for all of `vsaplingin`, **MINUS**
+  - the sum of ZEC going to shielded `Sapling output notes` and `vpub_new_sapling` fields for all of `vsaplingout`
+  - is exactly zero.
 
-**R9. Mandatory Transparency Across Z1↔Z2 Transfers:** Only **R6** allows transfer of value from `Z1` addresses to/from `Z2` addresses. There is no blinding or hiding available for transferring across address types.
+- **R9. Mandatory Transparency Across Z1↔Z2 Transfers:** Only **R6** allows transfer of value from `Z1` addresses to/from `Z2` addresses. There is no blinding or hiding available for transferring across address types.
 
 **Notes:**
 
