@@ -1,3 +1,5 @@
+*WARNING:* I, Nathan, just wrote this up as a braindump and I haven't even seen the Sapling Spec yet! So don't treat this as anything but a completely tentative proposal.
+
 **Proposal for Sapling Consensus Rules:**
 
 Have we begun to specify the high-level consensus rules for the Sapling protocol?
