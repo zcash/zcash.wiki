@@ -29,7 +29,9 @@ To run a subset of tests, use a regular expression with the flag ``--gtest_filte
 ./src/zcash-gtest --gtest_filter=DeprecationTest.*
 ```
 
-For BOOST tests:
+For debugging: ``--gtest_break_on_failure``.
+
+To run a subset of BOOST tests:
 ```
 src/test/test_bitcoin -t TESTGROUP/TESTNAME
 ```
