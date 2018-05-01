@@ -42,6 +42,11 @@ Interleaved CI Releases
 - Production environment is only changed with explicit releases on known
   dates interleaved with releases. (Maybe 1st Tuesday of each month?)
 
+Sprints and Releases
+====================
+
+We now work in engineering sprints that are two weeks long. During the sprints that envelop the release dates, only the Release Coordinator should issue `@zkbot r+` requests (so that they can coordinate the merge queue carefully). During any other sprint, the second reviewer should `@zkbot r+` immediately upon accepting the PR as part of their review.
+
 Infrastructure Desiderata
 =========================
 
