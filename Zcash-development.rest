@@ -83,7 +83,7 @@ Alpha releases used a different convention: ``v0.11.2.z<N>`` (because Zcash was 
 Commit messages
 ===============
 
-Commit messages should contain enough information in the first line to be able to scan a list of patches and identify which one is being searched for. Please be aware that using `certain keywords <https://help.github.com/articles/closing-issues-using-keywords/>`_ either in the first comment of a merged PR or in the message of a merged commit will auto-close the referenced ticket. The auto-close keywords are "close[ds]", "resolve[ds]", and "fix(e[ds])?". These keywords should only be used if a PR *fully* addresses a ticket; if in any doubt, don't use them and leave the ticket to be closed manually.
+Commit messages should contain enough information in the first line to be able to scan a list of patches and identify which one is being searched for. Please be aware that using `certain keywords <https://help.github.com/articles/closing-issues-using-keywords/>`_ either in the first comment of a merged PR or in the message of a merged commit will auto-close the referenced ticket. The auto-close keywords are "close[ds]", "resolve[ds]", and "fix(e[ds])?". These keywords should only be used if a PR or an individual commit *fully* addresses a ticket; if in any doubt, don't use them and leave the ticket to be closed manually.
 
 
 Misc Notes
