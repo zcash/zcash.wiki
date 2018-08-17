@@ -1,3 +1,3 @@
-Since our launch, for the 1.0.0 release and later, please see our [[1.0-user-guide]].
+Please see our [Read the docs](https://zcash.readthedocs.io/en/latest/rtd_pages/rtd_docs/user_guide.html) page.
 
-[meta: don't delete this page since the history may be useful and should be preserved.]
+[Meta: don't delete this page since the history may be useful and should be preserved. The [[1.0-User-Guide]] page also has useful history.]
