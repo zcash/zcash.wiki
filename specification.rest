@@ -29,7 +29,7 @@ Assigned Numbers
 Protocol versions
 -----------------
 
-The current version as of zcashd v2.0.0 is [170007](https://github.com/zcash/zcash/blob/4f82febcf1098c22a70e566abd35d5ed3f317c94/src/version.h#L12).
+The current version as of zcashd v2.0.0 is `170007 <https://github.com/zcash/zcash/blob/4f82febcf1098c22a70e566abd35d5ed3f317c94/src/version.h#L12>`_.
 
 Mainnet Alert Codes
 -------------------
