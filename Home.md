@@ -1,0 +1,1 @@
+This wiki is deprecated. The most up to date documentation is in [Read The Docs](https://zcash.readthedocs.io).
