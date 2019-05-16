@@ -1,1 +1,0 @@
-This guide has moved to our [Read the docs](https://zcash.readthedocs.io/en/latest/rtd_pages/install_debian_bin_packages.html) pages.
