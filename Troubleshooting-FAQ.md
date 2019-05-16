@@ -1,1 +1,0 @@
-This guide has moved to our [Read the docs](https://zcash.readthedocs.io/en/latest/rtd_pages/troubleshooting_guide.html) pages.
